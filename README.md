@@ -8,10 +8,10 @@
 
 | Achievement | Details |
 |---|---|
-| 🎖️ NCC C Certificate | National Cadet Corps — Highest Level Certificate |
-| 🏸 Badminton | Active Player |
-| 🤖 AI Learner | B.Tech Artificial Intelligence |
-💬 Quote I Live By
+| NCC C Certificate | National Cadet Corps — Highest Level Certificate |
+| Badminton | Active Player |
+| AI Learner | B.Tech Artificial Intelligence |
+
 
 > *"The more I learn, the more I realize how much I don't know."*
 > — And that's what keeps me going! 
