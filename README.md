@@ -64,3 +64,4 @@ done
 echo
 echo "Done. Ab manually 2 kaam: (a) profile pe 'Customize your pins' se pins set karo,"
 echo "(b) naya README.md kavi-svg/kavi-svg repo mein paste karo."
+
