@@ -1,4 +1,4 @@
-<h1 align="center">hey, i'm Kavyanjali ✨</h1>
+<h1 align="center">Hey, i'm Kavyanjali ✨</h1>
 
 <p align="center">
   <b>AI/ML engineer in the making</b> · final-year B.Tech CSE (AI) @ Gautam Buddha University<br>
